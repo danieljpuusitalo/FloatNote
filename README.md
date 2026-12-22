@@ -256,3 +256,5 @@ manager, something has gone wrong.
 ## License
 
 MIT License
+
+Author: [Daniel Uusitalo](https://danieluusitalo.com)
